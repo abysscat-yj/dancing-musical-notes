@@ -13,6 +13,10 @@
 ![Python](https://img.shields.io/badge/server-Python%203%20%E6%A0%87%E5%87%86%E5%BA%93-ff7ac8?style=flat-square&logo=python&logoColor=white)
 ![Output](https://img.shields.io/badge/%E8%BE%93%E5%87%BA-1080%C3%971920%20%C2%B7%2060fps-9dffb0?style=flat-square)
 
+<img src="docs/images/hero.jpg" alt="跳动音符画面：月光、夜樱、灯会烟火、极光雪湖、城市暮色" width="100%">
+
+<sub>以上画面全部由浏览器实时渲染，曲目为内置的公版 / 原创曲谱（德彪西《月光》、巴赫 C 大调前奏曲、《欢乐颂》、原创《Starlight Waltz》、乔普林《枫叶拉格》）。</sub>
+
 </div>
 
 ---
@@ -32,6 +36,11 @@
 > Everything on screen is a pure function of time, so frame-exact export is built in.
 
 ## 🖼 九套主题 · 九种情绪
+
+<div align="center">
+<img src="docs/images/themes.jpg" alt="九套主题" width="100%">
+<br><sub>同一首曲子、同一时刻换上九套主题（顺序与下表一致：从左到右、从上到下）</sub>
+</div>
 
 | 主题 | 情绪 | 画面元素 |
 |---|---|---|
