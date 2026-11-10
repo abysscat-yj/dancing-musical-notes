@@ -36,6 +36,11 @@ A **zero-build, browser-only** music visualizer. Give it a MusicXML / MIDI / ABC
 
 Everything on screen is a pure function of time, so scrubbing, pausing and frame-exact offline export all show exactly the same frame.
 
+<div align="center">
+<img src="docs/images/console.jpg" alt="The app: score panel, live preview and the look console" width="100%">
+<br><sub>The app in action: score &amp; recording panel on the left, live 9:16 preview in the middle, the look console on the right.</sub>
+</div>
+
 ## 🖼 Nine themes · nine moods
 
 <div align="center">
