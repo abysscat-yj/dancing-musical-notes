@@ -1,0 +1,12 @@
+{
+  "title": "Maple Leaf Rag",
+  "composer": "Scott Joplin",
+  "source": "MuseTrainer public domain MusicXML library (github.com/musetrainer/library)",
+  "license": "public-domain",
+  "backdrop": "city-dusk",
+  "display": {
+    "title": "Maple Leaf Rag",
+    "subtitle": "Scott Joplin · 1899",
+    "tagline": "～ 华灯初上，脚步轻快"
+  }
+}

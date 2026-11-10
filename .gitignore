@@ -1,0 +1,15 @@
+# 输出：录制的视频、逐帧导出、截图
+out/
+
+# 曲库里的本机状态：合成好的混音缓存、控制台自动保存的每曲画面配置
+library/*/.cache/
+library/*/look.json
+library/*/.*.tmp
+
+# 系统 / 编辑器
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.claude/settings.local.json

@@ -1,0 +1,82 @@
+html, body { margin: 0; height: 100%; background: #0d0c0b; overflow: hidden; font: 13px/1.4 -apple-system, "PingFang SC", sans-serif; color: #e8e4dc; }
+#stage { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; object-fit: contain; }
+#abc-host { position: absolute; left: -20000px; top: 0; width: 1600px; }
+
+#panel {
+  position: fixed; top: 14px; left: 14px; width: 260px; padding: 14px;
+  background: rgba(20, 18, 28, 0.88); backdrop-filter: blur(14px) saturate(1.2);
+  border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; box-shadow: 0 12px 40px rgba(0,0,0,0.45);
+  display: flex; flex-direction: column; gap: 8px; max-height: calc(100vh - 56px); overflow-y: auto;
+}
+#panel.hidden { display: none; }
+#panel h1 { font-size: 14px; margin: 0 0 4px; font-weight: 600; letter-spacing: 1px; background: linear-gradient(90deg, #ffd98a, #c9b8ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+#seek { accent-color: #9b84ff; }
+#panel label { display: flex; flex-direction: column; gap: 3px; color: #b9b3a8; }
+#panel label.slider { flex-direction: row; align-items: center; justify-content: space-between; }
+#panel label.slider input { width: 140px; }
+#panel select, #panel textarea { background: rgba(255,255,255,0.07); color: #eee; border: 1px solid rgba(255,255,255,0.1); border-radius: 7px; padding: 6px; font: inherit; }
+#panel textarea { width: 100%; box-sizing: border-box; height: 220px; font: 11px/1.35 Menlo, monospace; resize: vertical; }
+#editor { display: flex; flex-direction: column; gap: 6px; }
+#editor[hidden] { display: none; }
+.row { display: flex; gap: 6px; }
+button, .btn { flex: 1; background: rgba(255,255,255,0.07); color: #eee; border: 1px solid rgba(255,255,255,0.12); border-radius: 7px; padding: 6px 8px; cursor: pointer; font: inherit; text-align: center; transition: background .15s; white-space: nowrap; }
+#panel label.btn { display: block; color: #eee; }
+button:hover, .btn:hover { background: rgba(255,255,255,0.13); }
+button.primary { background: linear-gradient(135deg, #5b47c8, #8b6cf0); border-color: #8f7cff; }
+button.rec { background: rgba(192,57,43,0.35); border-color: #c0392b; }
+button.rec.on { background: #c0392b; }
+#seek { width: 100%; }
+#status { color: #9c968c; font-size: 12px; min-height: 16px; white-space: pre-wrap; }
+.hint { color: #6f6a62; font-size: 11px; margin: 0; }
+
+/* lil-gui 控制台 */
+.lil-gui.root { position: fixed; top: 14px; right: 14px; max-height: calc(100vh - 28px); overflow-y: auto; overscroll-behavior: contain;
+  --width: 340px; --name-width: 46%; --row-height: 26px; --widget-height: 22px; --spacing: 5px; --padding: 6px; --font-size: 12px; --input-font-size: 12px;
+  --background-color: rgba(20, 18, 28, 0.9); --text-color: #e9e4f2; --title-background-color: rgba(255,255,255,0.04); --title-text-color: #f4efff;
+  --widget-color: rgba(255,255,255,0.07); --hover-color: rgba(255,255,255,0.12); --focus-color: rgba(255,255,255,0.16);
+  --number-color: #c9b8ff; --string-color: #ffd98a; --folder-indent: 8px;
+  --font-family: -apple-system, "PingFang SC", sans-serif; border-radius: 14px; backdrop-filter: blur(14px) saturate(1.2);
+  border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 12px 40px rgba(0,0,0,0.45); scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.15) transparent; }
+.lil-gui.root.hidden { display: none; }
+.lil-gui.root > .title { font-size: 13px; font-weight: 600; letter-spacing: 1px; padding: 10px 12px; background: linear-gradient(90deg, rgba(122,92,255,0.28), rgba(255,170,90,0.12)); }
+/* 一级分组：带色条的卡片标题 */
+.lil-gui.root > .children > .lil-gui > .title { font-weight: 600; padding-left: 12px; border-left: 3px solid #8b74ff; margin-top: 4px; background: rgba(255,255,255,0.05); }
+.lil-gui.root > .children > .lil-gui:nth-child(1) > .title { border-left-color: #ffcf4a; }
+.lil-gui.root > .children > .lil-gui:nth-child(2) > .title { border-left-color: #ff8fb8; }
+.lil-gui.root > .children > .lil-gui:nth-child(3) > .title { border-left-color: #6fd0ff; }
+.lil-gui .lil-gui .lil-gui > .title { color: #cfc6e4; font-weight: 500; }
+.lil-gui .controller.function button { border-radius: 6px; }
+.lil-gui .controller.function .name { color: #f4efff; }
+.lil-gui input[type=text], .lil-gui select, .lil-gui .display { border-radius: 5px; }
+.lil-gui .slider { border-radius: 5px; }
+.lil-gui .fill { background: linear-gradient(90deg, #6a56d8, #b38cff); }
+/* 本曲配置的信息条 */
+.dn-songbar { margin: 6px 8px 4px; padding: 8px 10px; border-radius: 9px; background: linear-gradient(135deg, rgba(255,207,74,0.13), rgba(122,92,255,0.12)); border: 1px solid rgba(255,255,255,0.07); }
+.dn-song { font-size: 13px; font-weight: 600; color: #fff6dc; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dn-save { margin-top: 3px; font-size: 11px; color: #b6aecb; }
+.dn-save[data-kind=ok] { color: #8fe0a8; }
+.dn-save[data-kind=err] { color: #ff8a8a; }
+.dn-save[data-kind=warn] { color: #ffcf6a; }
+.row.report { align-items: center; }
+#report { flex: 1; color: #8fd3a8; font-size: 11px; line-height: 1.35; }
+#report-dl { flex: 0 0 auto; padding: 3px 8px; font-size: 11px; }
+
+/* 进度条上的录制终点标记 */
+.seek-wrap { position: relative; }
+#seek-end { position: absolute; top: 50%; width: 3px; height: 16px; margin: -8px 0 0 -1.5px; background: #ff6b6b; border-radius: 2px; box-shadow: 0 0 6px rgba(255,90,90,0.8); pointer-events: none; }
+.row.rec-end { align-items: center; font-size: 12px; color: #b9b3a8; }
+.row.rec-end span { flex: 0 0 auto; }
+#rec-end { width: 64px; flex: 0 0 64px; background: rgba(255,255,255,0.07); color: #eee; border: 1px solid rgba(255,255,255,0.12); border-radius: 7px; padding: 5px 6px; font: inherit; text-align: center; }
+#rec-end-clear { flex: 0 0 auto; padding: 6px 9px; }
+/* 录制中浮条 */
+#rec-hud { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); z-index: 10; display: flex; align-items: center; gap: 10px;
+  padding: 8px 10px 8px 14px; border-radius: 999px; background: rgba(20, 18, 28, 0.88); border: 1px solid rgba(255,107,107,0.4);
+  backdrop-filter: blur(12px); box-shadow: 0 8px 30px rgba(0,0,0,0.5); font-size: 13px; color: #f4efff; }
+#rec-hud[hidden] { display: none; }
+#rec-hud .dot { width: 9px; height: 9px; border-radius: 50%; background: #ff4d4d; animation: recblink 1.2s infinite; }
+@keyframes recblink { 50% { opacity: 0.25; } }
+#rec-time { font-variant-numeric: tabular-nums; }
+#rec-hud .bar { width: 140px; height: 4px; border-radius: 2px; background: rgba(255,255,255,0.15); overflow: hidden; }
+#rec-bar { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #ff6b6b, #ffb36b); }
+#rec-stop { flex: 0 0 auto; border-radius: 999px; background: rgba(255,77,77,0.25); border-color: rgba(255,107,107,0.6); padding: 5px 12px; }
+#rec-stop:disabled { opacity: 0.5; cursor: default; }

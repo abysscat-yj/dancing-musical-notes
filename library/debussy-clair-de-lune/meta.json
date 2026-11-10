@@ -1,0 +1,12 @@
+{
+  "title": "Clair de Lune",
+  "composer": "Claude Debussy",
+  "source": "MuseTrainer public domain MusicXML library (github.com/musetrainer/library)",
+  "license": "public-domain",
+  "backdrop": "starry-meadow",
+  "display": {
+    "title": "Clair de Lune",
+    "subtitle": "Claude Debussy · 月光",
+    "tagline": "～ 月亮把山坡照成了一首诗"
+  }
+}

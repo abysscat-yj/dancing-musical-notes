@@ -1,0 +1,12 @@
+{
+  "title": "Gymnopédie No. 1",
+  "composer": "Erik Satie",
+  "source": "MuseTrainer public domain MusicXML library (github.com/musetrainer/library)",
+  "license": "public-domain",
+  "backdrop": "rain-city",
+  "display": {
+    "title": "Gymnopédie No. 1",
+    "subtitle": "Erik Satie",
+    "tagline": "～ 雨慢慢下，心慢慢静"
+  }
+}

@@ -1,0 +1,20 @@
+X:1
+T:Prelude I
+T:in C major · BWV 846
+C:Johann Sebastian Bach
+M:4/4
+L:1/16
+Q:"Adagio" 1/4=66
+%%score {RH | LH}
+V:RH clef=treble name="Piano"
+V:LH clef=bass
+K:C
+% 每半小节：左手 p1 p2，右手 (休止) p3 p4 p5 p3 p4 p5
+[V:RH] z2 Gce Gce z2 Gce Gce | z2 Adf Adf z2 Adf Adf | z2 Gdf Gdf z2 Gdf Gdf | z2 Gce Gce z2 Gce Gce |
+[V:LH] C2 E6 C2 E6 | C2 D6 C2 D6 | B,2 D6 B,2 D6 | C2 E6 C2 E6 |
+[V:RH] z2 Aea Aea z2 Aea Aea | z2 ^FAd FAd z2 FAd FAd | z2 Gdg Gdg z2 Gdg Gdg | z2 EGc EGc z2 EGc EGc |
+[V:LH] C2 E6 C2 E6 | C2 D6 C2 D6 | B,2 D6 B,2 D6 | B,2 C6 B,2 C6 |
+[V:RH] z2 EGc EGc z2 EGc EGc | z2 D^Fc DFc z2 DFc DFc | z2 DGB DGB z2 DGB DGB | z2 EG^c EGc z2 EGc EGc |
+[V:LH] A,2 C6 A,2 C6 | D,2 A,6 D,2 A,6 | G,2 B,6 G,2 B,6 | G,2 _B,6 G,2 _B,6 |
+[V:RH] z2 DAd DAd z2 DAd DAd | z2 DFB DFB z2 DFB DFB | z2 CGc CGc z2 CGc CGc | [EGc]16 |]
+[V:LH] F,2 A,6 F,2 A,6 | F,2 _A,6 F,2 _A,6 | E,2 G,6 E,2 G,6 | C,16 |]

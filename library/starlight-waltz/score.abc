@@ -1,0 +1,16 @@
+X:1
+T:Starlight Waltz
+T:an original jazz waltz
+C:Dancing Notes
+M:3/4
+L:1/8
+Q:"Dreamy" 1/4=126
+%%score {RH | LH}
+%%dn-staffwidth 4700
+%%titleleft true
+V:RH clef=treble name="Piano"
+V:LH clef=bass
+K:C
+% 单行长卷轴：所有小节写在同一行，镜头一路平滑横移
+[V:RH] A2 c2 e2 | g3 f ed | d2 f2 a2 | g6 | A2 c2 e2 | g2 f2 ^c2 | d3 e fa | g2 fe dB | c2 e2 g2 | b3 a ge | f2 a2 c'2 | b4 g2 | d2 f2 a2 | g3 e ^cA | d2 f2 B2 | c6 | e2 g2 c'2 | b3 a ^fd | g2 b2 d'2 | c'4 b2 | ^f2 a2 c'2 | b3 a ^dB | e2 g2 B2 | ^c2 e2 g2 | f2 a2 d'2 | c'3 b ag | g2 e2 b2 | a3 g e^c | d2 f2 a2 | b3 g fd | e2 g2 b2 | Hc'6 |]
+[V:LH] F,,2 C,2 E,2 | E,,2 B,,2 D,2 | D,,2 A,,2 C,2 | C,,2 G,,2 B,,2 | F,,2 C,2 E,2 | E,,2 A,,2 G,2 | D,,2 A,,2 C,2 | G,,2 D,2 F,2 | F,,2 C,2 E,2 | E,,2 B,,2 D,2 | D,,2 A,,2 C,2 | C,,2 G,,2 B,,2 | _B,,,2 F,,2 A,,2 | A,,2 E,2 G,2 | D,,2 C,2 G,,2 | C,,2 G,,2 E,2 | A,,2 E,2 G,2 | D,,2 A,,2 ^F,2 | G,,2 D,2 ^F,2 | C,,2 G,,2 E,2 | ^F,,2 C,2 E,2 | B,,2 ^F,2 A,2 | E,,2 B,,2 D,2 | A,,2 E,2 G,2 | D,,2 A,,2 C,2 | G,,2 D,2 F,2 | E,,2 B,,2 D,2 | A,,2 E,2 G,2 | D,,2 A,,2 C,2 | G,,2 D,2 F,2 | C,,2 G,,2 E,2 | H[C,,G,,E,]6 |]
